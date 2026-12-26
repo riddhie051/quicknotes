@@ -2,6 +2,12 @@
 
 A beginner-friendly full-stack notes management app built with **Flutter**, **Dart**, and **Serverpod 4**, configured to persist notes in **PostgreSQL** and serve the **Flutter Web** app directly alongside the backend on **Serverpod Cloud**.
 
+## Live Deployment
+
+- **Flutter Web App:** https://quicknotes.serverpod.space/
+- **Serverpod API:** https://quicknotes.api.serverpod.space
+- **GitHub Repository:** https://github.com/riddhie051/quicknotes
+
 ## Features
 
 - **Create** notes with a title and description
