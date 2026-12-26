@@ -1,0 +1,8 @@
+greeting:
+  - hello:
+note:
+  - getAllNotes:
+  - getNoteById:
+  - createNote:
+  - updateNote:
+  - deleteNote:

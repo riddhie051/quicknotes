@@ -1,0 +1,13 @@
+### A note saved in the QuickNotes database.
+class: Note
+table: notes
+
+fields:
+  ### The title of the note.
+  title: String
+  ### The body/description of the note.
+  description: String
+  ### Timestamp when the note was created (UTC).
+  createdAt: DateTime
+  ### Timestamp when the note was last updated (UTC).
+  updatedAt: DateTime

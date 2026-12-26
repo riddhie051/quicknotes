@@ -1,0 +1,30 @@
+services:
+  # Development services
+  postgres:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "8090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: quicknotes
+      POSTGRES_PASSWORD: "ThUFKwBV7-qLtR0BEbRYnodky7Pighde"
+    volumes:
+      - quicknotes_data:/var/lib/postgresql/data
+
+
+  # Test services
+  postgres_test:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "9090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: quicknotes_test
+      POSTGRES_PASSWORD: "vGt8JkpnP9HPbg7VWiItVwZe0KdGAsos"
+    volumes:
+      - quicknotes_test_data:/var/lib/postgresql/data
+
+
+volumes:
+  quicknotes_data:
+  quicknotes_test_data:
